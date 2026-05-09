@@ -1,0 +1,16 @@
+4 layer architecture
+
+UI
+=> component
+=> pages
+
+Hook(for managing state and api)
+=>hooks
+
+State(storing data of the usenme from yhe frontend ) => data store
+=>auth.context.jss
+=>ai.context.jss
+
+API(connection between frontend and backend)
+=>services
+  =>auth.api.js
